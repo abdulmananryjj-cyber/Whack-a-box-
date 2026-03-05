@@ -1,0 +1,19 @@
+Color Reflex Master – Full Ownership License
+
+Copyright (c) 2026 Abdul
+
+Permission is hereby granted, free of charge, to the recipient (the “Licensee”), 
+to take full ownership of the software, including all source code, assets, and 
+documentation associated with the game "Color Reflex Master", and to use, copy, 
+modify, merge, publish, distribute, sublicense, and/or sell copies of the software 
+without any restriction.
+
+The Licensee is granted full intellectual property rights and ownership, 
+including the right to claim the work as their own.
+
+The software is provided "as is", without warranty of any kind, either express or implied, 
+including but not limited to the warranties of merchantability, fitness for a particular purpose, 
+and non-infringement. In no event shall the original author (Abdul) be liable for any claims, 
+damages, or other liability arising from the use or distribution of the software.
+
+By using this software, the Licensee accepts the terms of this license.
